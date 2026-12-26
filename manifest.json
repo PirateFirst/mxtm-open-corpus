@@ -1,0 +1,222 @@
+{
+  "name": "MXTM Open Corpus",
+  "repository": "https://github.com/PirateFirst/mxtm-open-corpus",
+  "pages_url": "https://piratefirst.github.io/mxtm-open-corpus/",
+  "purveyor_corpus_url": "https://purveyor.site/corpus/",
+  "knowledge_graph_url": "https://piratefirst.github.io/mxtm-substack-mirror/graph.html",
+  "author": "Martin Chartrand (Pirate First | MXTM)",
+  "generated_at_utc": "2026-12-26T17:06:48Z",
+  "separation_rule": "author_role martin is Martin Chartrand's own words or works he published. author_role ai is a model response or a model-maintained memory. Only author_role martin may be cited as his statements. Claude memories are ai.",
+  "totals": {
+    "grand_total_records": 33538,
+    "mandate_002_records": 33423,
+    "mandate_002_martin_statements": 18713,
+    "mandate_002_ai_interpretations": 14710,
+    "purveyor_site_records": 79,
+    "sibling_repo_records": 36,
+    "total_martin_authored_records": 18828
+  },
+  "mandate_002_sources": {
+    "claude": {
+      "records": 2803,
+      "martin_statements": 1405,
+      "ai_interpretations": 1398,
+      "words": 2943146,
+      "date_span": [
+        "2025-06-03",
+        "2026-12-02"
+      ]
+    },
+    "substack": {
+      "records": 974,
+      "martin_statements": 974,
+      "ai_interpretations": 0,
+      "words": 5539279,
+      "date_span": [
+        "2021-07-13",
+        "2026-12-24"
+      ]
+    },
+    "x": {
+      "records": 3601,
+      "martin_statements": 3601,
+      "ai_interpretations": 0,
+      "words": 46335,
+      "date_span": [
+        "2023-12-27",
+        "2026-12-24"
+      ]
+    },
+    "suno": {
+      "records": 49,
+      "martin_statements": 49,
+      "ai_interpretations": 0,
+      "words": 9609,
+      "date_span": [
+        "2024-05-03",
+        "2026-12-04"
+      ]
+    },
+    "youtube": {
+      "records": 2402,
+      "martin_statements": 2402,
+      "ai_interpretations": 0,
+      "words": 18309,
+      "date_span": [
+        "2026-12-19",
+        "2026-12-24"
+      ]
+    },
+    "chatgpt": {
+      "records": 20871,
+      "martin_statements": 8714,
+      "ai_interpretations": 12157,
+      "words": 4962295,
+      "date_span": [
+        "2023-03-24",
+        "2026-12-24"
+      ]
+    },
+    "google_flow": {
+      "records": 495,
+      "martin_statements": 331,
+      "ai_interpretations": 164,
+      "words": 27855,
+      "date_span": [
+        "2025-12-19",
+        "2026-12-24"
+      ]
+    },
+    "xai_grok": {
+      "records": 2228,
+      "martin_statements": 1237,
+      "ai_interpretations": 991,
+      "words": 625953,
+      "date_span": [
+        "2024-12-18",
+        "2026-12-24"
+      ]
+    }
+  },
+  "splits": [
+    {
+      "path": "splits/ai_interpretations/ai_interpretations.part01.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part01.jsonl",
+      "bytes": 36648341,
+      "records": 7801,
+      "sha256": "57ebd420fc9f60483884e57c771eaa9325fe61bc0aa837c3ff7249252684039d"
+    },
+    {
+      "path": "splits/ai_interpretations/ai_interpretations.part02.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part02.jsonl",
+      "bytes": 30405471,
+      "records": 6909,
+      "sha256": "931d56e2f4ab637dc17ce8c4a926bac70b75f8d0be971093574d701de4aaa55e"
+    },
+    {
+      "path": "splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl",
+      "bytes": 36699116,
+      "records": 6952,
+      "sha256": "9cab74d308a3e3f5a72270df806055ceb1489b01b4da25d41b51b85de39d8db0"
+    },
+    {
+      "path": "splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl",
+      "bytes": 2226575,
+      "records": 517,
+      "sha256": "615c532f441f49ce00fd4db442947ebc6575b530e02716ddbbf29ad285168d3a"
+    },
+    {
+      "path": "splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
+      "bytes": 202266,
+      "records": 105,
+      "sha256": "9d0e8778533f8274f080598972c002143e02353bfc9ae7961f8e5ebb9b62bda7"
+    },
+    {
+      "path": "splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl",
+      "bytes": 3228403,
+      "records": 690,
+      "sha256": "4c02fffece2b9f1302b06005af783e52b6c0011f2664a671f550ab310319cac0"
+    },
+    {
+      "path": "splits/martin_statements/martin_statements.part01.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part01.jsonl",
+      "bytes": 36693140,
+      "records": 9455,
+      "sha256": "ed7f1c9af6b451fa155bda781518aaeeffd149df5444d0257886ffed6fb73146"
+    },
+    {
+      "path": "splits/martin_statements/martin_statements.part02.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part02.jsonl",
+      "bytes": 22722015,
+      "records": 9258,
+      "sha256": "3d5fad55f8ae337d707a3249781396a149c95064b182e966a46777fab544bf91"
+    },
+    {
+      "path": "splits/media_manifests/chatgpt_media_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/chatgpt_media_manifest.json",
+      "bytes": 446042,
+      "records": null,
+      "sha256": "de652b59362d461be8ce8c1c5dac4bdd3a8e2ebda0cad9e448495cc3b83593db"
+    },
+    {
+      "path": "splits/media_manifests/google_flow_media_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/google_flow_media_manifest.json",
+      "bytes": 705672,
+      "records": null,
+      "sha256": "ff89e86bc6ad48fe9f82b5191f3d2c55a873c8d0ffec2b1363c90a7ca2d6af4d"
+    },
+    {
+      "path": "splits/media_manifests/grok_imagine_posts.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/grok_imagine_posts.json",
+      "bytes": 683845,
+      "records": null,
+      "sha256": "a4da8c550be3f7afcebc7c9fd37ccbbc8fbf19adb0cb2c6f8acfd702d922068f"
+    },
+    {
+      "path": "splits/media_manifests/grok_media_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/grok_media_manifest.json",
+      "bytes": 1277626,
+      "records": null,
+      "sha256": "2ee24dded0b958238a5d07c64d9b2995d06a90d7c00eceb46364f721e791cc9d"
+    },
+    {
+      "path": "splits/media_manifests/suno_tracks_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/suno_tracks_manifest.json",
+      "bytes": 138938,
+      "records": null,
+      "sha256": "5d14aa84b83c1d469d2fa5f24f4607f09c8fb9ff64b96368b48a05a9647dbeae"
+    },
+    {
+      "path": "splits/media_manifests/x_videos_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/x_videos_manifest.json",
+      "bytes": 309107,
+      "records": null,
+      "sha256": "cddc953fa30cd96d59ef3ce9974ece778b376077e3534abb6cbb508768f02d47"
+    },
+    {
+      "path": "splits/purveyor_site/purveyor_assets_manifest.json",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/purveyor_site/purveyor_assets_manifest.json",
+      "bytes": 3605,
+      "records": null,
+      "sha256": "80dcef45eb89974fc1148bfc86a865f2365b2a7fa15bce5f3dceed3445fea3c7"
+    },
+    {
+      "path": "splits/purveyor_site/purveyor_repo_corpus.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/purveyor_site/purveyor_repo_corpus.jsonl",
+      "bytes": 1330350,
+      "records": 79,
+      "sha256": "ec9462f838cc6e8327684c258374fcfa2100cd044ded2e9c4ecabde76e7a2004"
+    },
+    {
+      "path": "splits/sibling_repos/sibling_repos_corpus.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/sibling_repos/sibling_repos_corpus.jsonl",
+      "bytes": 148825,
+      "records": 36,
+      "sha256": "e3c6264ecc56c3c470215ad4cf2ede8b527f0c8d7d4f387c4b67279b51126ece"
+    }
+  ]
+}

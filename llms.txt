@@ -1,0 +1,45 @@
+# MXTM Open Corpus · llms.txt
+
+> Unified public addressable training repository for Martin Chartrand (Pirate First | MXTM).
+> 33,538 addressable records across 8 Mandate 002 continuity sources, the full purveyor.site repository, and sibling public MXTM repositories.
+
+## Primary Entry Points
+
+- Consultable Web Viewer: https://piratefirst.github.io/mxtm-open-corpus/
+- Purveyor.site Corpus Portal: https://purveyor.site/corpus/
+- Live 3D Knowledge Graph: https://piratefirst.github.io/mxtm-substack-mirror/graph.html
+- Book of Books (974 Substack Works): https://piratefirst.github.io/mxtm-substack-mirror/
+- Machine Manifest (SHA-256 & raw URLs): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/manifest.json
+- HuggingFace Dataset Info: https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/dataset_info.json
+- Compact Browse Index: https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/browse_index.json
+
+## Voice Separation
+
+- author_role = "martin" (18,828 records): Martin Chartrand's own statements, works, prompts, posts, lyrics, and site/repo files.
+- author_role = "ai" (14,710 records): AI model outputs and model-maintained memories. Cite only author_role = "martin" as Martin Chartrand.
+
+## Direct Raw Training Splits
+
+- splits/ai_interpretations/ai_interpretations.part01.jsonl (7801 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part01.jsonl
+- splits/ai_interpretations/ai_interpretations.part02.jsonl (6909 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part02.jsonl
+- splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl (6952 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl
+- splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl (517 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl
+- splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl (105 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl
+- splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl (690 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl
+- splits/martin_statements/martin_statements.part01.jsonl (9455 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part01.jsonl
+- splits/martin_statements/martin_statements.part02.jsonl (9258 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part02.jsonl
+- splits/media_manifests/chatgpt_media_manifest.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/chatgpt_media_manifest.json
+- splits/media_manifests/google_flow_media_manifest.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/google_flow_media_manifest.json
+- splits/media_manifests/grok_imagine_posts.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/grok_imagine_posts.json
+- splits/media_manifests/grok_media_manifest.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/grok_media_manifest.json
+- splits/media_manifests/suno_tracks_manifest.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/suno_tracks_manifest.json
+- splits/media_manifests/x_videos_manifest.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/media_manifests/x_videos_manifest.json
+- splits/purveyor_site/purveyor_assets_manifest.json (manifest): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/purveyor_site/purveyor_assets_manifest.json
+- splits/purveyor_site/purveyor_repo_corpus.jsonl (79 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/purveyor_site/purveyor_repo_corpus.jsonl
+- splits/sibling_repos/sibling_repos_corpus.jsonl (36 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/sibling_repos/sibling_repos_corpus.jsonl
+
+## Contact & Channels
+
+- X: https://x.com/veejaytsunamix (main) and https://x.com/pirate_first (Spanish)
+- Purveyor.site: https://purveyor.site/
+- GitHub: https://github.com/PirateFirst

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MXTM Open Corpus · Pirate First | Martin Chartrand</title>
+<meta name="description" content="Consultable public training corpus for Martin Chartrand (Pirate First | MXTM): 33,538 addressable records across ChatGPT, Claude, xAI/Grok, Google Flow, Substack, X, YouTube, Suno, purveyor.site, and sibling MXTM repositories.">
+<style>
+  :root {
+    --bg: #0a0c10;
+    --panel: #11151f;
+    --panel-2: #161c2a;
+    --border: rgba(148, 163, 184, 0.16);
+    --text: #e6edf6;
+    --muted: #94a3b8;
+    --gold: #d4af37;
+    --gold-soft: rgba(212, 175, 55, 0.14);
+    --blue: #38bdf8;
+    --blue-soft: rgba(56, 189, 248, 0.14);
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.08), transparent 40%),
+                radial-gradient(circle at top left, rgba(212, 175, 55, 0.07), transparent 38%),
+                var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 64px; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+    gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+  }
+  .eyebrow {
+    font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold);
+    font-weight: 700; margin-bottom: 6px;
+  }
+  h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.02em; }
+  .sub { margin: 0; color: var(--muted); max-width: 720px; font-size: 15px; }
+  .nav-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px;
+    border-radius: 999px; font-size: 13px; font-weight: 600;
+    border: 1px solid var(--border); background: var(--panel); color: var(--text);
+    cursor: pointer; transition: border-color .15s, background .15s;
+  }
+  .btn:hover { border-color: var(--blue); text-decoration: none; background: var(--panel-2); }
+  .btn.gold { border-color: rgba(212,175,55,.45); background: var(--gold-soft); color: #f7df8b; }
+  .btn.blue { border-color: rgba(56,189,248,.45); background: var(--blue-soft); color: #bae6fd; }
+  .stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px; margin: 20px 0 24px;
+  }
+  .stat {
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .stat .num { font-size: 24px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
+  .stat .num.gold { color: var(--gold); }
+  .stat .num.blue { color: var(--blue); }
+  .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .panel {
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 18px; margin-bottom: 20px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 16px; color: #f8fafc; }
+  .hint-group { margin-bottom: 12px; }
+  .hint-label {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--muted); margin-bottom: 6px; font-weight: 700;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
+    cursor: pointer; transition: all .15s;
+  }
+  .chip:hover { border-color: var(--blue); }
+  .chip.active { background: var(--blue-soft); border-color: var(--blue); color: #e0f2fe; }
+  .chip.gold.active { background: var(--gold-soft); border-color: var(--gold); color: #fef08a; }
+  .chip .cnt { opacity: 0.72; font-weight: 500; margin-left: 4px; }
+  .search-bar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px;
+  }
+  .search-bar input {
+    flex: 1 1 260px; padding: 11px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: #0c1018; color: var(--text);
+    font-size: 14px; outline: none;
+  }
+  .search-bar input:focus { border-color: var(--blue); }
+  .results-meta {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 8px; margin: 12px 0; font-size: 13px; color: var(--muted);
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
+  .card {
+    background: var(--panel-2); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .card-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 11px; }
+  .badge {
+    padding: 2px 8px; border-radius: 999px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.04em; font-size: 10px;
+  }
+  .b-martin { background: var(--gold-soft); color: #f7df8b; border: 1px solid rgba(212,175,55,.35); }
+  .b-ai { background: var(--blue-soft); color: #bae6fd; border: 1px solid rgba(56,189,248,.35); }
+  .b-src { background: rgba(148,163,184,.12); color: #cbd5e1; }
+  .card h3 { margin: 0; font-size: 15px; line-height: 1.35; color: #f8fafc; word-break: break-word; }
+  .card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .card-foot {
+    margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(148,163,184,.1);
+    display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted);
+  }
+  .pager { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+  td code { color: #cbd5e1; font-size: 12px; word-break: break-all; }
+  .table-wrap { overflow-x: auto; }
+  footer {
+    margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="eyebrow">Pirate First | MXTM · Mandate 002 Public Training Corpus</div>
+      <h1>MXTM Open Corpus</h1>
+      <p class="sub">Machine-addressable public dataset uniting Martin Chartrand's 8 scrubbed Mandate 002 continuity sources, the full <strong>purveyor.site</strong> repository, and sibling public MXTM repositories. Martin's voice and AI interpretations are strictly separated.</p>
+    </div>
+    <div class="nav-actions">
+      <a class="btn gold" href="https://piratefirst.github.io/mxtm-substack-mirror/graph.html" target="_blank" rel="noopener">Explore in 3D</a>
+      <a class="btn blue" href="https://purveyor.site/corpus/">Purveyor.site /corpus/</a>
+      <a class="btn" href="https://piratefirst.github.io/mxtm-substack-mirror/" target="_blank" rel="noopener">Book of Books</a>
+      <a class="btn" href="https://github.com/PirateFirst/mxtm-open-corpus" target="_blank" rel="noopener">GitHub Repo</a>
+      <a class="btn" href="manifest.json">manifest.json</a>
+      <a class="btn" href="llms.txt">llms.txt</a>
+    </div>
+  </header>
+
+  <section class="stats" id="stats-grid">
+    <div class="stat"><div class="num gold" id="st-total">33,538</div><div class="lbl">Total Addressable Records</div></div>
+    <div class="stat"><div class="num" id="st-martin">18,828</div><div class="lbl">Martin Voice & Published Files</div></div>
+    <div class="stat"><div class="num blue" id="st-ai">14,710</div><div class="lbl">AI Interpretations (Separated)</div></div>
+    <div class="stat"><div class="num">10</div><div class="lbl">Integrated Sources & Repos</div></div>
+    <div class="stat"><div class="num">17</div><div class="lbl">Direct Raw JSONL / Manifests</div></div>
+  </section>
+
+  <section class="panel">
+    <h2>Browse What Is In Stock</h2>
+    <div class="hint-group">
+      <div class="hint-label">Voice Filter</div>
+      <div class="chips" id="voice-chips">
+        <button class="chip gold active" data-voice="all">All Voices</button>
+        <button class="chip gold" data-voice="martin">Martin Only (Authoritative)</button>
+        <button class="chip gold" data-voice="ai">AI Interpretations Only</button>
+      </div>
+    </div>
+    <div class="hint-group">
+      <div class="hint-label">Sources (Full Corpus Counts)</div>
+      <div class="chips" id="source-chips"></div>
+    </div>
+    <div class="hint-group">
+      <div class="hint-label">Subjects & Canon Themes</div>
+      <div class="chips" id="subject-chips"></div>
+    </div>
+    <div class="hint-group">
+      <div class="hint-label">Document Types</div>
+      <div class="chips" id="doctype-chips"></div>
+    </div>
+    <div class="search-bar">
+      <input type="search" id="q" placeholder="Search titles, excerpts, protocols, treatises, prompts, tracks, or purveyor.site files..." aria-label="Search MXTM Open Corpus">
+      <button class="btn" id="reset-btn" type="button">Reset Filters</button>
+    </div>
+    <div class="results-meta">
+      <span id="status-line">Loading browse index...</span>
+      <span id="sample-note">Client-side explorer covers all 974 Substack works, all purveyor.site files, all 49 Suno tracks, sibling repos, and highlights from every AI & social source. Download raw JSONL below for all 33,538 records.</span>
+    </div>
+    <div class="grid" id="results-grid"></div>
+    <div class="pager">
+      <button class="btn" id="prev-btn" type="button">Previous</button>
+      <span id="page-info" style="align-self:center;font-size:13px;color:var(--muted);"></span>
+      <button class="btn" id="next-btn" type="button">Next</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Direct Addressable Training Splits (Raw GitHub JSONL & Manifests)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Split / File Path</th><th>Records</th><th>Size</th><th>Direct Raw URL</th></tr>
+        </thead>
+        <tbody id="splits-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <span>Martin Chartrand · Pirate First | MXTM · #TheEndOfTheWorldIsCancelled</span>
+    <span><a href="dataset_info.json">dataset_info.json</a> · <a href="manifest.json">manifest.json</a> · <a href="llms.txt">llms.txt</a> · <a href="https://purveyor.site/">purveyor.site</a></span>
+  </footer>
+</div>
+
+<script>
+const SOURCE_LABELS = {
+  chatgpt: "ChatGPT",
+  x: "X / Social Media of One",
+  claude: "Claude",
+  youtube: "YouTube",
+  xai_grok: "xAI / Grok",
+  substack: "Substack Canon",
+  google_flow: "Google Flow",
+  suno: "Suno #VjTsuZik",
+  purveyor_site: "purveyor.site Repo",
+  sibling_repo: "Sibling MXTM Repos"
+};
+
+let DATA = null;
+let state = { voice: "all", source: "all", subject: "all", doctype: "all", q: "", page: 1 };
+const PAGE_SIZE = 24;
+
+function esc(s) {
+  return String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+}
+
+function buildChips(el, entries, activeVal, onClick, isGold) {
+  el.innerHTML = "";
+  for (const [val, label, count] of entries) {
+    const b = document.createElement("button");
+    b.className = "chip" + (isGold ? " gold" : "") + (activeVal === val ? " active" : "");
+    b.innerHTML = esc(label) + (count !== undefined ? '<span class="cnt">' + count.toLocaleString() + "</span>" : "");
+    b.onclick = () => onClick(val);
+    el.appendChild(b);
+  }
+}
+
+function renderFilters() {
+  const sc = DATA.source_counts;
+  const srcEntries = [["all", "All Sources", DATA.totals.grand_total_records]];
+  for (const [k, v] of Object.entries(sc)) {
+    srcEntries.push([k, SOURCE_LABELS[k] || k, v]);
+  }
+  buildChips(document.getElementById("source-chips"), srcEntries, state.source, v => {
+    state.source = v; state.page = 1; renderFilters(); renderResults();
+  });
+
+  const subCounts = {};
+  const dtCounts = {};
+  for (const it of DATA.items) {
+    for (const s of (it.sub || [])) subCounts[s] = (subCounts[s] || 0) + 1;
+    dtCounts[it.dt] = (dtCounts[it.dt] || 0) + 1;
+  }
+  const subEntries = [["all", "All Subjects"]].concat(
+    Object.entries(subCounts).sort((a,b) => b[1] - a[1]).map(([k,v]) => [k, k, v])
+  );
+  buildChips(document.getElementById("subject-chips"), subEntries, state.subject, v => {
+    state.subject = v; state.page = 1; renderFilters(); renderResults();
+  });
+
+  const dtEntries = [["all", "All Types"]].concat(
+    Object.entries(dtCounts).sort((a,b) => b[1] - a[1]).map(([k,v]) => [k, k, v])
+  );
+  buildChips(document.getElementById("doctype-chips"), dtEntries, state.doctype, v => {
+    state.doctype = v; state.page = 1; renderFilters(); renderResults();
+  });
+
+  document.querySelectorAll("#voice-chips .chip").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.voice === state.voice);
+  });
+}
+
+function renderResults() {
+  const q = state.q.trim().toLowerCase();
+  const filtered = DATA.items.filter(it => {
+    if (state.voice !== "all" && it.v !== state.voice) return false;
+    if (state.source !== "all" && it.s !== state.source) return false;
+    if (state.subject !== "all" && !(it.sub || []).includes(state.subject)) return false;
+    if (state.doctype !== "all" && it.dt !== state.doctype) return false;
+    if (q) {
+      const hay = (it.t + " " + it.x + " " + it.dt + " " + (it.sub || []).join(" ") + " " + it.s).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  if (state.page > totalPages) state.page = totalPages;
+  const start = (state.page - 1) * PAGE_SIZE;
+  const slice = filtered.slice(start, start + PAGE_SIZE);
+
+  document.getElementById("status-line").textContent =
+    "Showing " + slice.length + " of " + filtered.length.toLocaleString() + " indexed records matching filters.";
+  document.getElementById("page-info").textContent = "Page " + state.page + " of " + totalPages;
+  document.getElementById("prev-btn").disabled = state.page <= 1;
+  document.getElementById("next-btn").disabled = state.page >= totalPages;
+
+  const grid = document.getElementById("results-grid");
+  grid.innerHTML = slice.map(it => {
+    const vBadge = it.v === "ai"
+      ? '<span class="badge b-ai">AI Voice</span>'
+      : '<span class="badge b-martin">Martin</span>';
+    const srcLabel = SOURCE_LABELS[it.s] || it.s;
+    const link = it.u ? '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">Open source</a>' : '<span>In JSONL split</span>';
+    return '<article class="card">' +
+      '<div class="card-top">' + vBadge +
+      '<span class="badge b-src">' + esc(srcLabel) + '</span>' +
+      '<span class="badge b-src">' + esc(it.dt) + '</span></div>' +
+      '<h3>' + esc(it.t) + '</h3>' +
+      '<p>' + esc(it.x) + (it.x && it.x.length >= 255 ? "..." : "") + '</p>' +
+      '<div class="card-foot"><span>' + esc(it.d || "Live repo") + (it.w ? " · " + it.w.toLocaleString() + " words" : "") + '</span>' + link + '</div>' +
+      '</article>';
+  }).join("");
+}
+
+function renderSplits() {
+  const tb = document.getElementById("splits-tbody");
+  tb.innerHTML = DATA.files.map(f => {
+    const mb = (f.bytes / (1024 * 1024)).toFixed(2) + " MiB";
+    const recs = f.records !== null ? f.records.toLocaleString() : "manifest";
+    return '<tr><td><code>' + esc(f.path) + '</code></td><td>' + recs + '</td><td>' + mb + '</td><td><a href="' + esc(f.raw_url) + '" target="_blank" rel="noopener">Raw JSONL / JSON</a></td></tr>';
+  }).join("");
+}
+
+fetch("browse_index.json")
+  .then(r => r.json())
+  .then(d => {
+    DATA = d;
+    document.getElementById("st-total").textContent = d.totals.grand_total_records.toLocaleString();
+    document.getElementById("st-martin").textContent = (d.totals.martin_statements + d.totals.purveyor_site_files + d.totals.sibling_repo_files).toLocaleString();
+    document.getElementById("st-ai").textContent = d.totals.ai_interpretations.toLocaleString();
+    renderFilters();
+    renderResults();
+    renderSplits();
+  })
+  .catch(err => {
+    document.getElementById("status-line").textContent = "Failed to load browse_index.json: " + err;
+  });
+
+document.querySelectorAll("#voice-chips .chip").forEach(btn => {
+  btn.onclick = () => { state.voice = btn.dataset.voice; state.page = 1; renderFilters(); renderResults(); };
+});
+document.getElementById("q").addEventListener("input", e => {
+  state.q = e.target.value; state.page = 1; renderResults();
+});
+document.getElementById("reset-btn").onclick = () => {
+  state = { voice: "all", source: "all", subject: "all", doctype: "all", q: "", page: 1 };
+  document.getElementById("q").value = "";
+  renderFilters(); renderResults();
+};
+document.getElementById("prev-btn").onclick = () => { if (state.page > 1) { state.page--; renderResults(); window.scrollTo({ top: 320, behavior: "smooth" }); } };
+document.getElementById("next-btn").onclick = () => { state.page++; renderResults(); window.scrollTo({ top: 320, behavior: "smooth" }); };
+</script>
+</body>
+</html>

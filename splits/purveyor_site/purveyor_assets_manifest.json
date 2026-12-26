@@ -1,0 +1,71 @@
+{
+  "repo": "PirateFirst/purveyor",
+  "branch": "gh-pages",
+  "text_files_in_jsonl": 79,
+  "binary_assets_count": 9,
+  "assets": [
+    {
+      "path": "open-wound-project/assets/body.woff",
+      "bytes": 39740,
+      "sha256": "592d20655cbc99307cf96c5460ca3bc9bde20399b11203db3dd2d01fa894eb46",
+      "url": "https://purveyor.site/open-wound-project/assets/body.woff",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/body.woff"
+    },
+    {
+      "path": "open-wound-project/assets/heading.woff",
+      "bytes": 22044,
+      "sha256": "ea7401118e8cde97ad5272f419f42096132d8c4d8e9ed78535d0015374ae77a4",
+      "url": "https://purveyor.site/open-wound-project/assets/heading.woff",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/heading.woff"
+    },
+    {
+      "path": "open-wound-project/assets/icon-192.png",
+      "bytes": 8374,
+      "sha256": "401bde61836fb959c2d20c13a132ebe327982c65a20b52bd8a9ebf8a299ea7e6",
+      "url": "https://purveyor.site/open-wound-project/assets/icon-192.png",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/icon-192.png"
+    },
+    {
+      "path": "open-wound-project/assets/icon-512.png",
+      "bytes": 25469,
+      "sha256": "97cc0bbb44a17663a88faf7bc6d5aae00e751f8ba531534e66d731d2fde01290",
+      "url": "https://purveyor.site/open-wound-project/assets/icon-512.png",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/icon-512.png"
+    },
+    {
+      "path": "open-wound-project/assets/love-pirates-feature.webp",
+      "bytes": 137814,
+      "sha256": "f8d44608d4386c4a9328afeb62d8aa7f99eab8b5f8e1d0ad1386d632bad08a25",
+      "url": "https://purveyor.site/open-wound-project/assets/love-pirates-feature.webp",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/love-pirates-feature.webp"
+    },
+    {
+      "path": "open-wound-project/assets/purveyor-comic.webp",
+      "bytes": 350288,
+      "sha256": "83550cde6fcaef4c53eba42e378eeae1def2f7b8ca0ade3a1a24149f5df21d94",
+      "url": "https://purveyor.site/open-wound-project/assets/purveyor-comic.webp",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/purveyor-comic.webp"
+    },
+    {
+      "path": "open-wound-project/assets/recovery-dawn-small.webp",
+      "bytes": 37116,
+      "sha256": "e0d463852593317bbee7496648b0f9715eb9abe90fe0e7ef6030954bbe215aed",
+      "url": "https://purveyor.site/open-wound-project/assets/recovery-dawn-small.webp",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/recovery-dawn-small.webp"
+    },
+    {
+      "path": "open-wound-project/assets/recovery-dawn.webp",
+      "bytes": 124558,
+      "sha256": "130133b7b9fe0f0128602b5602f88222a3223f0ed0d7e619fd9ca2648c85719d",
+      "url": "https://purveyor.site/open-wound-project/assets/recovery-dawn.webp",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/recovery-dawn.webp"
+    },
+    {
+      "path": "open-wound-project/assets/strong.woff",
+      "bytes": 41020,
+      "sha256": "b9271da6b15d3eddeba904f690a90da947da96d91d911781dea230b06a5d7763",
+      "url": "https://purveyor.site/open-wound-project/assets/strong.woff",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/purveyor/gh-pages/open-wound-project/assets/strong.woff"
+    }
+  ]
+}

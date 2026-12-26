@@ -1,0 +1,70 @@
+{
+  "dataset_name": "mxtm-open-corpus",
+  "description": "Overarching public addressable training repository for Martin Chartrand (Pirate First | MXTM), combining all 8 scrubbed Mandate 002 continuity sources with the complete purveyor.site repository and sibling public MXTM repositories.",
+  "homepage": "https://purveyor.site/corpus/",
+  "repository": "https://github.com/PirateFirst/mxtm-open-corpus",
+  "author": "Martin Chartrand (Pirate First | MXTM)",
+  "languages": [
+    "en",
+    "es-MX",
+    "fr-CA",
+    "multilingual"
+  ],
+  "license": "CC-BY-4.0 (attribution to Martin Chartrand / Pirate First | MXTM)",
+  "total_records": 33538,
+  "data_files": {
+    "martin_statements": [
+      "splits/martin_statements/martin_statements.part01.jsonl",
+      "splits/martin_statements/martin_statements.part02.jsonl"
+    ],
+    "ai_interpretations": [
+      "splits/ai_interpretations/ai_interpretations.part01.jsonl",
+      "splits/ai_interpretations/ai_interpretations.part02.jsonl"
+    ],
+    "purveyor_site": [
+      "splits/purveyor_site/purveyor_repo_corpus.jsonl"
+    ],
+    "sibling_repos": [
+      "splits/sibling_repos/sibling_repos_corpus.jsonl"
+    ],
+    "dialogue_pairs": [
+      "splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl",
+      "splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl",
+      "splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
+      "splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl"
+    ]
+  },
+  "raw_data_urls": {
+    "martin_statements": [
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part01.jsonl",
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part02.jsonl"
+    ],
+    "ai_interpretations": [
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part01.jsonl",
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part02.jsonl"
+    ],
+    "purveyor_site": [
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/purveyor_site/purveyor_repo_corpus.jsonl"
+    ],
+    "sibling_repos": [
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/sibling_repos/sibling_repos_corpus.jsonl"
+    ],
+    "dialogue_pairs": [
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl",
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl",
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl"
+    ]
+  },
+  "features": {
+    "id": "string",
+    "source": "string",
+    "author_role": "string (martin | ai)",
+    "speaker_class": "string",
+    "record_type": "string",
+    "date": "string",
+    "title": "string",
+    "url": "string",
+    "text": "string"
+  }
+}
