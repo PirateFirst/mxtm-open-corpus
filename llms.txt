@@ -24,6 +24,7 @@
 - splits/ai_interpretations/ai_interpretations.part02.jsonl (6909 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/ai_interpretations/ai_interpretations.part02.jsonl
 - splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl (6952 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl
 - splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl (517 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl
+- splits/dialogue_pairs/claude_dialogue_pairs.part01.jsonl (1329 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/claude_dialogue_pairs.part01.jsonl
 - splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl (105 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl
 - splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl (690 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl
 - splits/martin_statements/martin_statements.part01.jsonl (9455 records): https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/martin_statements/martin_statements.part01.jsonl

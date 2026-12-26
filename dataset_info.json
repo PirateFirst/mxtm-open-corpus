@@ -30,6 +30,7 @@
     "dialogue_pairs": [
       "splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl",
       "splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl",
+      "splits/dialogue_pairs/claude_dialogue_pairs.part01.jsonl",
       "splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
       "splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl"
     ]
@@ -52,6 +53,7 @@
     "dialogue_pairs": [
       "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part01.jsonl",
       "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/chatgpt_dialogue_pairs.part02.jsonl",
+      "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/claude_dialogue_pairs.part01.jsonl",
       "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
       "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/grok_dialogue_pairs.part01.jsonl"
     ]

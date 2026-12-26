@@ -5,7 +5,7 @@
   "purveyor_corpus_url": "https://purveyor.site/corpus/",
   "knowledge_graph_url": "https://piratefirst.github.io/mxtm-substack-mirror/graph.html",
   "author": "Martin Chartrand (Pirate First | MXTM)",
-  "generated_at_utc": "2026-12-26T17:06:48Z",
+  "generated_at_utc": "2026-12-26T17:11:35Z",
   "separation_rule": "author_role martin is Martin Chartrand's own words or works he published. author_role ai is a model response or a model-maintained memory. Only author_role martin may be cited as his statements. Claude memories are ai.",
   "totals": {
     "grand_total_records": 33538,
@@ -126,6 +126,13 @@
       "bytes": 2226575,
       "records": 517,
       "sha256": "615c532f441f49ce00fd4db442947ebc6575b530e02716ddbbf29ad285168d3a"
+    },
+    {
+      "path": "splits/dialogue_pairs/claude_dialogue_pairs.part01.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/PirateFirst/mxtm-open-corpus/main/splits/dialogue_pairs/claude_dialogue_pairs.part01.jsonl",
+      "bytes": 20459289,
+      "records": 1329,
+      "sha256": "cbbf8ace16d6396ad5ee0e6982a4a6cd152dedf75498547326c026e3842a3bcf"
     },
     {
       "path": "splits/dialogue_pairs/google_flow_dialogue_pairs.part01.jsonl",
